@@ -24,7 +24,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 anyhow = "1"
 chrono = { version = "0.4", features = ["serde"] }
-gix = "0.80"
+gix = "0.83"
 ignore = "0.4"
 similar = "2"
 arboard = "3"
